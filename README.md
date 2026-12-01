@@ -16,9 +16,9 @@
 <details>
 <summary><strong>Veja o programa em ação · 12 s</strong></summary>
 
-<p align="center"><img src="./imagens/demo-editada.gif" alt="Demonstração das telas Início, Agenda, Estatísticas e Linha do tempo do Auto Farm PRO" width="100%"></p>
+https://github.com/user-attachments/assets/4c638514-64a2-423b-b3da-09d086427e21
 
-Gravação da interface com o app pausado. Veja o painel, o ajuste de horário, as estatísticas e a Linha do tempo.
+Demonstração com som. Veja o painel, o ajuste de horário, as estatísticas e a Linha do tempo.
 
 </details>
 
