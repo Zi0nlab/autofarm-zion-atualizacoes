@@ -16,7 +16,7 @@
 <details>
 <summary><strong>Veja o programa em ação · 18 s</strong></summary>
 
-<p align="center"><img src="./imagens/demonstracao-autofarm.gif" alt="Demonstração animada das telas Início, Agenda e Linha do tempo do Auto Farm PRO" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Zi0nlab/autofarm-zion-atualizacoes/143a58ffd89884f74ad80ef714086beccb6b5a36/imagens/demonstracao-autofarm.gif" alt="Demonstração animada das telas Início, Agenda e Linha do tempo do Auto Farm PRO" width="100%"></p>
 
 Tour pelas telas do app pausado. Veja o status da sessão, os controles de horário e o resumo do dia.
 
