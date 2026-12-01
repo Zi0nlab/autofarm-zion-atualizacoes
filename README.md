@@ -1,4 +1,4 @@
-<p align="center"><img src="./capa-autofarm.png" alt="Auto Farm PRO para Windows, por Zionlab" width="82%"></p>
+<p align="center"><img src="./imagens/capa-autofarm.png" alt="Auto Farm PRO para Windows, por Zionlab" width="82%"></p>
 
 <div align="center">
 
@@ -10,13 +10,13 @@
 
 ## Conheça o painel
 
-<p align="center"><img src="./painel-autofarm.png" alt="Painel inicial da v6.1 com status da sessão, contadores e atalhos rápidos" width="92%"></p>
+<p align="center"><img src="./imagens/painel-autofarm.png" alt="Painel inicial da v6.1 com status da sessão, contadores e atalhos rápidos" width="92%"></p>
 <p align="center"><em>Tela inicial do Auto Farm PRO v6.1, com a sessão pausada.</em></p>
 
 <details>
 <summary><strong>Ver a tela de Estatísticas</strong></summary>
 
-<p align="center"><img src="./estatisticas-autofarm.png" alt="Tela de Estatísticas com totais e gráfico de partidas dos últimos sete dias" width="92%"></p>
+<p align="center"><img src="./imagens/estatisticas-autofarm.png" alt="Tela de Estatísticas com totais e gráfico de partidas dos últimos sete dias" width="92%"></p>
 <p align="center"><em>Visão semanal em uma instalação sem histórico de partidas.</em></p>
 
 </details>
