@@ -1,33 +1,42 @@
+<p align="center"><img src="./capa-autofarm.png" alt="Auto Farm PRO para Windows, por Zionlab" width="100%"></p>
+
 <div align="center">
 
-# Auto Farm PRO
-
-**Agenda de sessões, estatísticas e atualizações para Windows.**  
-Desenvolvido por **Zionlab** para Fortnite.
-
-[![Baixar para Windows](https://img.shields.io/badge/Baixar_para_Windows-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/latest/download/AutoFarmPRO.exe)
-
-[Ver versões](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases) · [Suporte no Discord](https://discord.com/users/695861369366642730)
+[![Baixar para Windows](https://img.shields.io/badge/Baixar_para_Windows-7C3AED?style=for-the-badge&logoColor=white)](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/latest/download/AutoFarmPRO.exe)
+[![Histórico de versões](https://img.shields.io/badge/Hist%C3%B3rico_de_vers%C3%B5es-24243A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases)
+[![Suporte no Discord](https://img.shields.io/badge/Suporte_no_Discord-39429E?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/695861369366642730)
 
 </div>
 
-## Recursos
+## Gerencie suas sessões de Fortnite
 
 | Agenda | Estatísticas | Linha do tempo |
 | :--- | :--- | :--- |
-| Programe horários e pausas para suas sessões. | Acompanhe tempo de uso e partidas por dia. | Consulte o histórico de partidas, pausas e outros eventos. |
+| Defina horários e pausas entre sessões. | Acompanhe partidas por dia e tempo de sessão. | Reveja partidas, pausas e eventos em ordem cronológica. |
 
-## Instalação
+## Novidades da v6.1
 
-1. Baixe o **AutoFarmPRO.exe** pelo botão acima.
+A janela **Novidades** reúne as alterações das versões que você pulou. Ela aparece depois de atualizar, quando o programa está aberto e a sessão está pausada. Para rever a lista, abra **Ajustes → Sobre → Ver novidades**.
+
+[Ver a publicação da v6.1](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v6.1)
+
+## Comece em três passos
+
+1. Baixe o **AutoFarmPRO.exe** pelo botão para Windows.
 2. Salve o arquivo em uma pasta de sua preferência e abra o programa.
 3. Na tela de ativação, insira sua licença.
 
-## Atualizações
+> [!NOTE]
+> O app procura novas versões ao abrir e verifica a assinatura digital antes de instalar uma atualização.
 
-O programa consulta a versão mais recente ao abrir. Quando houver uma atualização, o aviso aparece no app. O atualizador confere a assinatura digital antes de instalar.
+<details>
+<summary><strong>O que é o arquivo .sig?</strong></summary>
 
-Na **v6.1**, a janela **Novidades** mostra o que mudou depois de atualizar. Você também pode consultá-la em **Ajustes → Sobre → Ver novidades**.
+O arquivo contém a assinatura digital que o atualizador usa para verificar o executável. Para instalar manualmente, baixe o arquivo **.exe**.
 
-> Se precisar de ajuda, fale com [Zionlab no Discord](https://discord.com/users/695861369366642730) e informe a versão que aparece no app. Guarde sua chave de licença em privado.
+</details>
 
+---
+
+**Precisa de ajuda?** Fale com [Zionlab no Discord](https://discord.com/users/695861369366642730) e informe a versão do app. Guarde sua chave de licença em privado.
+    
