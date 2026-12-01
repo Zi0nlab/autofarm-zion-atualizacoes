@@ -14,6 +14,15 @@
 <p align="center"><em>Tela inicial do Auto Farm PRO v6.1, com a sessão pausada.</em></p>
 
 <details>
+<summary><strong>Veja o programa em ação · 18 s</strong></summary>
+
+<p align="center"><img src="./imagens/demonstracao-autofarm.gif" alt="Demonstração animada das telas Início, Agenda e Linha do tempo do Auto Farm PRO" width="100%"></p>
+
+Tour pelas telas do app pausado. Veja o status da sessão, os controles de horário e o resumo do dia.
+
+</details>
+
+<details>
 <summary><strong>Ver a tela de Estatísticas</strong></summary>
 
 <p align="center"><img src="./imagens/estatisticas-autofarm.png" alt="Tela de Estatísticas com totais e gráfico de partidas dos últimos sete dias" width="92%"></p>
