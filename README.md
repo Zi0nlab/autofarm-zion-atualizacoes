@@ -8,17 +8,17 @@
 
 </div>
 
-## Conheça o painel
+## Trailer do Auto Farm PRO
+
+https://github.com/user-attachments/assets/e5f1390b-b436-404f-a65f-7a7d247e199f
+
+Em 23 segundos, veja o painel, a Agenda, as Estatísticas, a Linha do tempo e os quatro temas lado a lado. Ative o som no player para ouvir a trilha.
+
+<details>
+<summary><strong>Ver captura do painel inicial</strong></summary>
 
 <p align="center"><img src="./imagens/painel-autofarm.png" alt="Painel inicial da v6.1 com status da sessão, contadores e atalhos rápidos" width="92%"></p>
 <p align="center"><em>Tela inicial do Auto Farm PRO v6.1, com a sessão pausada.</em></p>
-
-<details>
-<summary><strong>Veja o programa em ação · 12 s</strong></summary>
-
-https://github.com/user-attachments/assets/00263dd0-bc1e-43a2-9360-bc097aed8c0c
-
-Demonstração com som. Veja o painel, o ajuste de horário, as estatísticas e a Linha do tempo.
 
 </details>
 
