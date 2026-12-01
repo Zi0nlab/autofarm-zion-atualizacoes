@@ -16,7 +16,7 @@
 <details>
 <summary><strong>Veja o programa em ação · 12 s</strong></summary>
 
-https://github.com/user-attachments/assets/4c638514-64a2-423b-b3da-09d086427e21
+https://github.com/user-attachments/assets/00263dd0-bc1e-43a2-9360-bc097aed8c0c
 
 Demonstração com som. Veja o painel, o ajuste de horário, as estatísticas e a Linha do tempo.
 
