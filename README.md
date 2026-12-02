@@ -10,22 +10,22 @@
 
 ## Trailer do Auto Farm PRO
 
-https://github.com/user-attachments/assets/e5f1390b-b436-404f-a65f-7a7d247e199f
+https://github.com/user-attachments/assets/ae5dac6b-76bf-4975-8fa7-088221aa5aaf
 
 Em 23 segundos, veja o painel, a Agenda, as Estatísticas, a Linha do tempo e os quatro temas lado a lado. Ative o som no player para ouvir a trilha.
 
 <details>
 <summary><strong>Ver captura do painel inicial</strong></summary>
 
-<p align="center"><img src="./imagens/painel-autofarm.png" alt="Painel inicial da v6.1 com status da sessão, contadores e atalhos rápidos" width="92%"></p>
-<p align="center"><em>Tela inicial do Auto Farm PRO v6.1, com a sessão pausada.</em></p>
+<p align="center"><img src="./imagens/painel-autofarm-sem-versao.png" alt="Painel inicial com status da sessão, contadores e atalhos rápidos" width="92%"></p>
+<p align="center"><em>Tela inicial do Auto Farm PRO, com a sessão pausada.</em></p>
 
 </details>
 
 <details>
 <summary><strong>Ver a tela de Estatísticas</strong></summary>
 
-<p align="center"><img src="./imagens/estatisticas-autofarm.png" alt="Tela de Estatísticas com totais e gráfico de partidas dos últimos sete dias" width="92%"></p>
+<p align="center"><img src="./imagens/estatisticas-autofarm-sem-versao.png" alt="Tela de Estatísticas com totais e gráfico de partidas dos últimos sete dias" width="92%"></p>
 <p align="center"><em>Visão semanal em uma instalação sem histórico de partidas.</em></p>
 
 </details>
@@ -65,11 +65,15 @@ Fale com [Zionlab no Discord](https://discord.com/users/695861369366642730). Inf
 
 </details>
 
-## Novidades da v6.1
+## Novidades da v6.3
 
-A janela **Novidades** reúne as mudanças das versões que você pulou. Ela aparece depois de atualizar, com o programa aberto e a sessão pausada. Para rever a lista, vá em **Ajustes → Sobre → Ver novidades**.
+- O app restaura o modo de janela maximizada do Fortnite quando essa opção está ativada.
+- A leitura do HUD do esquadrão usa uma referência própria para cada tamanho de janela.
+- A captura direta da janela do Fortnite também funciona quando o jogo está em primeiro plano.
 
-[Ver a publicação da v6.1](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v6.1)
+Você também pode consultar as mudanças no app em **Ajustes → Sobre → Ver novidades**.
+
+[Ver a publicação da v6.3](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v6.3)
 
 ---
 
