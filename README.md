@@ -65,15 +65,14 @@ Fale com [Zionlab no Discord](https://discord.com/users/695861369366642730). Inf
 
 </details>
 
-## Novidades da v6.3
+## Novidades da v6.5
 
-- O app restaura o modo de janela maximizada do Fortnite quando essa opção está ativada.
-- A leitura do HUD do esquadrão usa uma referência própria para cada tamanho de janela.
-- A captura direta da janela do Fortnite também funciona quando o jogo está em primeiro plano.
+- O app procura atualizações ao iniciar e a cada 10 minutos enquanto está aberto. Se o aviso já estiver visível, ele não repete o som nem o registro.
+- Melhorias no reconhecimento do aviso de pareamento e no retorno à aba **Jogar**, com referências incluídas no app.
 
 Você também pode consultar as mudanças no app em **Ajustes → Sobre → Ver novidades**.
 
-[Ver a publicação da v6.3](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v6.3)
+[Ver a publicação da v6.5](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v6.5)
 
 ---
 
