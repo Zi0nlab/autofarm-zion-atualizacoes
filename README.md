@@ -65,13 +65,13 @@ Fale com [Zionlab no Discord](https://discord.com/users/695861369366642730). Inf
 
 </details>
 
-## Novidades da v7.1
+## Novidades da v7.2
 
-- **Baús nos últimos 7 dias.** Compare os totais diários e veja a melhor partida, o melhor dia e os baús do time hoje em **Estatísticas → Baús**.
-- **Limpeza de replays temporários.** O app pode apagar gravações temporárias antigas e manter os totais já registrados. Os cinco temporários mais recentes e os replays salvos com nome são preservados.
-- **Saída de partidas.** A detecção de time AFK ganhou um novo critério. Se uma saída falhar, a nova tentativa acontece após 15 segundos.
+- **Final Treasure Hour.** Veja no painel inicial a contagem regressiva para o evento de 5 de dezembro. O app avisa 10 minutos antes e oferece dicas com opções para aplicar ou restaurar ajustes.
+- **Baús seus e do time.** A Ilha dinâmica, as metas e o resumo da sessão agora somam os baús registrados no replay. O gráfico de sete dias distingue as contagens por cor.
+- **Mouse e interface.** O app dá tempo para concluir seleções e arrastes antes de mover o cursor. Os números de melhor dia e última partida ganharam mais espaço.
 
-[Ver as notas da v7.1](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.1)
+[Ver as notas da v7.2](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.2)
 
 ---
 
