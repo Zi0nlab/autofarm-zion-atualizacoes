@@ -65,16 +65,13 @@ Fale com [Zionlab no Discord](https://discord.com/users/695861369366642730). Inf
 
 </details>
 
-## Novidades da v7.0
+## Novidades da v7.1
 
-- **Abates e vitórias nos replays.** Veja abates, vitórias, média por partida e melhor colocação em **Estatísticas**.
-- **Baús na data certa.** Partidas noturnas passam a aparecer no dia correspondente ao seu horário local.
-- **Pular junto com o time.** Ative o novo ajuste em **Estatísticas → Baús** para acompanhar o salto do esquadrão.
-- **Galeria de Recompensas.** Ao abrir a aba, o filtro volta para **Tudo**.
+- **Baús nos últimos 7 dias.** Compare os totais diários e veja a melhor partida, o melhor dia e os baús do time hoje em **Estatísticas → Baús**.
+- **Limpeza de replays temporários.** O app pode apagar gravações temporárias antigas e manter os totais já registrados. Os cinco temporários mais recentes e os replays salvos com nome são preservados.
+- **Saída de partidas.** A detecção de time AFK ganhou um novo critério. Se uma saída falhar, a nova tentativa acontece após 15 segundos.
 
-Ative o contador de replays em **Estatísticas → Baús** para começar a acompanhar seus resultados. A janela **Ajustes → Sobre → Ver novidades** reúne o histórico de mudanças.
-
-[Ver as notas da v7.0](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.0)
+[Ver as notas da v7.1](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.1)
 
 ---
 
