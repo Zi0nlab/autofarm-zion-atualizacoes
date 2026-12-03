@@ -65,14 +65,16 @@ Fale com [Zionlab no Discord](https://discord.com/users/695861369366642730). Inf
 
 </details>
 
-## Novidades da v6.5
+## Novidades da v7.0
 
-- O app procura atualizações ao iniciar e a cada 10 minutos enquanto está aberto. Se o aviso já estiver visível, ele não repete o som nem o registro.
-- Melhorias no reconhecimento do aviso de pareamento e no retorno à aba **Jogar**, com referências incluídas no app.
+- **Abates e vitórias nos replays.** Veja abates, vitórias, média por partida e melhor colocação em **Estatísticas**.
+- **Baús na data certa.** Partidas noturnas passam a aparecer no dia correspondente ao seu horário local.
+- **Pular junto com o time.** Ative o novo ajuste em **Estatísticas → Baús** para acompanhar o salto do esquadrão.
+- **Galeria de Recompensas.** Ao abrir a aba, o filtro volta para **Tudo**.
 
-Você também pode consultar as mudanças no app em **Ajustes → Sobre → Ver novidades**.
+Ative o contador de replays em **Estatísticas → Baús** para começar a acompanhar seus resultados. A janela **Ajustes → Sobre → Ver novidades** reúne o histórico de mudanças.
 
-[Ver a publicação da v6.5](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v6.5)
+[Ver as notas da v7.0](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.0)
 
 ---
 
