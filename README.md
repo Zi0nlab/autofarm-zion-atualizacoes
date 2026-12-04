@@ -8,12 +8,12 @@
 
 </div>
 
-## Novidades da v7.3
+## Novidades da v7.4
 
-> [!TIP]
-> **Recompensas registradas mesmo com o farm pausado.** Se a tela de recompensa aparecer logo após a pausa, o app salva a captura na galeria e registra a recompensa. Você pode resgatar manualmente durante a pausa ou retomar o farm sem contar a mesma recompensa duas vezes.
+> [!IMPORTANT]
+> **Hora do Tesouro Surpresa — 4 de dezembro, das 20h às 23h.** O painel inicial mostra a contagem regressiva, e a Ilha dinâmica e o Windows avisam 10 minutos antes. Em **Dicas para o evento**, você pode revisar sua configuração. Após as 23h30, o painel passa a mostrar a **Final Treasure Hour de 5 de dezembro**.
 
-[Ver as notas da v7.3](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.3)
+[Ver as notas da v7.4](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.4)
 
 ## Veja o Auto Farm PRO em ação
 
