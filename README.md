@@ -8,12 +8,12 @@
 
 </div>
 
-## Novidades da v7.4
+## Novidades da v7.5
 
-> [!IMPORTANT]
-> **Hora do Tesouro Surpresa — 4 de dezembro, das 20h às 23h.** O painel inicial mostra a contagem regressiva, e a Ilha dinâmica e o Windows avisam 10 minutos antes. Em **Dicas para o evento**, você pode revisar sua configuração. Após as 23h30, o painel passa a mostrar a **Final Treasure Hour de 5 de dezembro**.
+- **Rolagem na tela Início.** Role a página para acessar os Atalhos rápidos quando o cartão do evento estiver no topo.
+- **Cartão do evento recolhível.** Use a seta no canto do cartão para deixá-lo compacto. O nome, a contagem regressiva e o botão de dicas continuam visíveis.
 
-[Ver as notas da v7.4](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.4)
+[Ver as notas da v7.5](https://github.com/Zi0nlab/autofarm-zion-atualizacoes/releases/tag/v7.5)
 
 ## Veja o Auto Farm PRO em ação
 
